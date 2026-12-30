@@ -5,9 +5,9 @@
 
 
 
-### Already done:
+## Already done:
 
-#### CH32H417 (By @its-darsh)
+### CH32H417
 
 
 <img width="1567" height="862" alt="image" src="https://github.com/user-attachments/assets/0755d7ff-7e7e-4658-ad7f-a5b3bb496b1f" />
@@ -20,7 +20,7 @@
 
 
 
-#### CH572
+### CH572
 <img width="477" height="602" alt="image" src="https://github.com/user-attachments/assets/94ae3b9d-4de3-43ea-9fc5-d12cb1389b40" />
 
 
